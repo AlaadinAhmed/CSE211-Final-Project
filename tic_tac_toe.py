@@ -125,7 +125,7 @@ def main():
     while mode_run:
         try:
             mode = int(input("Select Mode: \n1. Player vs. Player\n2. Player vs. Computer\nChoice: "))
-            if mode != 1 or mode != 2:
+            if mode not in (1,2):
                 print ("Please Choose 1 or 2")
         except ValueError:
             print ("Please Choose 1 or 2")
