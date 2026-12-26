@@ -179,7 +179,8 @@ def main():
                     if play == 'n':
                         game_on = False
                         play_again = False
-                    if play == 'y':
+                    elif play == 'y':
+                        board = create_board()
                         game_on = True
                         play_again = False
                     else:
